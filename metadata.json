@@ -1,0 +1,6 @@
+{
+  "name": "RoutePilot AI – Intelligent Traffic & Smart Commute Optimization Platform",
+  "description": "AI-powered multi-modal commute planner, intelligent traffic routing, and route optimization platform for office employees",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
